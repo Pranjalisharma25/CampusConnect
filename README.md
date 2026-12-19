@@ -51,22 +51,22 @@ Students often miss important college events and announcements because informati
 ### Home Dashboard and Events
 
 <p align="center">
-  <img src="screenshots/home.png" width="260" />
-  <img src="screenshots/events.png" width="260" />
+  <img src="screenshots/home.jpeg" width="260" />
+  <img src="screenshots/events.jpeg" width="260" />
 </p>
 
 ### Category Filtering and Event Details
 
 <p align="center">
-  <img src="screenshots/filter.png" width="260" />
-  <img src="screenshots/details.png" width="260" />
+  <img src="screenshots/filter.jpeg" width="260" />
+  <img src="screenshots/details.jpeg" width="260" />
 </p>
 
 ### Saved Events and Campus Notices
 
 <p align="center">
-  <img src="screenshots/saved.png" width="260" />
-  <img src="screenshots/notices.png" width="260" />
+  <img src="screenshots/saved.jpeg" width="260" />
+  <img src="screenshots/notices.jpeg" width="260" />
 </p>
 
 ## Application Architecture
@@ -94,12 +94,12 @@ flowchart TD
 CampusConnect/
 ├── assets/
 ├── screenshots/
-│   ├── home.png
-│   ├── events.png
-│   ├── filter.png
-│   ├── details.png
-│   ├── saved.png
-│   └── notices.png
+│   ├── home.jpeg
+│   ├── events.jpeg
+│   ├── filter.jpeg
+│   ├── details.jpeg
+│   ├── saved.jpeg
+│   └── notices.jpeg
 ├── src/
 │   ├── data/
 │   │   └── events.js
